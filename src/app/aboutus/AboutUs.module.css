@@ -1,0 +1,53 @@
+.imageTextSections {
+  padding: 50px 10%;
+  font-family: "Albert Sans", "light", sans-serif;
+}
+
+.imageTextContainer {
+  display: flex;
+  align-items: center;
+  font-family: "Albert Sans", "light", sans-serif;
+
+  justify-content: space-between;
+  margin-bottom: 60px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.imageTextContainer.reverse {
+  flex-direction: row-reverse;
+}
+
+.imageSide,
+.textSide {
+  flex: 1;
+  min-width: 300px;
+}
+
+.imageSide img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.textSide h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #0a1f44;
+}
+
+.textSide p {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .imageTextContainer {
+    flex-direction: column;
+  }
+
+  .imageTextContainer.reverse {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,75 @@
+.attractions-wrapper {
+    background-color: #f3f4f6;
+    padding: 60px 20px;
+    min-height: 100vh;
+  }
+  
+  .attractions-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #1f2937;
+  }
+  
+  .attractions-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  
+  @media (min-width: 768px) {
+    .attractions-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  .attraction-card {
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 520px;
+  }
+  
+  .attraction-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  }
+  
+  .attraction-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+  
+  .attraction-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+  }
+  
+  .attraction-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #111827;
+  }
+  
+  .attraction-location {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-bottom: 8px;
+  }
+  
+  .attraction-description {
+    font-size: 0.95rem;
+    color: #374151;
+    text-align: justify;
+    line-height: 1.6;
+    flex-grow: 1;
+  }
+  

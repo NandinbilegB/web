@@ -1,0 +1,64 @@
+.insert-news-container {
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  padding: 50px;
+  font-family: "Albert Sans", "light", sans-serif;
+}
+
+.insert-news-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.insert-news-form {
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.insert-news-form .form-group {
+  margin-bottom: 20px;
+}
+
+.insert-news-form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.insert-news-form input[type="text"],
+.insert-news-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.insert-news-form input:focus,
+.insert-news-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.insert-news-form button {
+  background-color: #002d5b;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.insert-news-form button:hover {
+  background-color: #004080;
+}

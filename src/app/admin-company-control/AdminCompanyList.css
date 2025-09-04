@@ -1,0 +1,76 @@
+.admin-container {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: "Albert Sans", "light", sans-serif;
+}
+
+.admin-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  padding: 15px 20px;
+  border-radius: 10px;
+}
+
+.company-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.company-name {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.approval-status {
+  font-size: 14px;
+  color: #555;
+}
+
+.company-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.action-button {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: white;
+  transition: 0.2s ease;
+}
+
+.edit {
+  background-color: #0066cc;
+}
+
+.approve {
+  background-color: #28a745;
+}
+
+.delete {
+  background-color: #dc3545;
+}
+
+.action-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
